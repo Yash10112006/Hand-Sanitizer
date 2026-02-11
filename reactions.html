@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formulation Chemistry - Hand Sanitizer Portal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="main-header">
+    <div class="container nav-container">
+      <div class="logo">Chemistry Experiment <span>Portal</span></div>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="main-nav" id="mainNav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="chemicals.html">Chemicals</a></li>
+          <li><a href="procedure.html">Procedure</a></li>
+          <li><a href="diagram.html">Block Diagram</a></li>
+          <li><a href="media.html">Media</a></li>
+          <li><a href="applications.html">Applications</a></li>
+          <li><a href="reactions.html" class="active">Reactions</a></li>
+          <li><a href="quiz.html" class="btn-nav">Quiz</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <section class="page-hero">
+      <div class="container">
+        <h1>Formulation Chemistry</h1>
+        <p>Explore the molecular interactions that make alcohol-based hand sanitizer effective, stable, and skin friendly.</p>
+      </div>
+    </section>
+
+    <section class="reactions-section">
+      <div class="container">
+        <div class="reaction-grid">
+          <article class="reaction-card">
+            <span class="reaction-type">Protein Denaturation</span>
+            <p class="reaction-equation">Alcohol(sol) + Protein(native) → Protein(denatured)</p>
+            <p class="reaction-description">Ethanol or isopropyl alcohol disrupts hydrogen bonding and hydrophobic interactions, unfolding microbial proteins and inactivating vital enzymes.</p>
+          </article>
+
+          <article class="reaction-card">
+            <span class="reaction-type">Membrane Disruption</span>
+            <p class="reaction-equation">Alcohol + Lipid bilayer → Solubilized lipids + Leaky membrane</p>
+            <p class="reaction-description">High-alcohol content dissolves lipid envelopes surrounding many viruses, allowing the solution to penetrate and denature interior proteins.</p>
+          </article>
+
+          <article class="reaction-card">
+            <span class="reaction-type">Peroxide Decomposition</span>
+            <p class="reaction-equation">2 H₂O₂ → 2 H₂O + O₂↑</p>
+            <p class="reaction-description">Hydrogen peroxide slowly decomposes, releasing oxygen that oxidizes spores and contaminants inside storage vessels during the 72-hour hold.</p>
+          </article>
+
+          <article class="reaction-card">
+            <span class="reaction-type">Humectant Hydrogen Bonding</span>
+            <p class="reaction-equation">Glycerol + H₂O ⇌ Glycerol·(H₂O)<sub>n</sub></p>
+            <p class="reaction-description">Glycerol forms extensive hydrogen bonds with water, retaining moisture on the skin’s surface and countering the drying nature of alcohol.</p>
+          </article>
+
+          <article class="reaction-card">
+            <span class="reaction-type">Carbomer Neutralization</span>
+            <p class="reaction-equation">Carbomer–COOH + Base → Carbomer–COO⁻ + H₂O</p>
+            <p class="reaction-description">When neutralized (often with triethanolamine), carbomer chains repel each other, swelling to create a stable gel that suspends the sanitizer uniformly.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="main-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Chemistry Experiment Learning Portal. All rights reserved.</p>
+      <p class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="quiz.html">Quiz</a>
+        <a href="media.html">Media</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
+

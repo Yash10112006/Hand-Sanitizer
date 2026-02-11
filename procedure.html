@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Procedure - Chemistry Experiment Learning Portal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="main-header">
+    <div class="container nav-container">
+      <div class="logo">Chemistry Experiment <span>Portal</span></div>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="main-nav" id="mainNav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="chemicals.html">Chemicals</a></li>
+          <li><a href="procedure.html" class="active">Procedure</a></li>
+          <li><a href="diagram.html">Block Diagram</a></li>
+          <li><a href="media.html">Media</a></li>
+          <li><a href="applications.html">Applications</a></li>
+          <li><a href="reactions.html">Reactions</a></li>
+          <li><a href="quiz.html" class="btn-nav">Quiz</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <section class="page-hero">
+      <div class="container">
+        <h1>Hand Sanitizer Production Procedure</h1>
+        <p>Follow these controlled steps to prepare an 80% v/v alcohol hand sanitizer that aligns with WHO guidance and local safety requirements.</p>
+      </div>
+    </section>
+
+    <section class="procedure-section">
+      <div class="container">
+        <section class="sanitizer-animation" aria-label="Animated diagram: how hand sanitizer is made">
+          <h2 class="animation-title">How Hand Sanitizer Is Made</h2>
+          <div class="flow-diagram">
+            <div class="flow-step step-alcohol">
+              <span class="ingredient-label">Alcohol</span>
+              <div class="ingredient-jug">
+                <div class="jug-body"></div>
+                <div class="liquid-pour"></div>
+              </div>
+              <div class="flow-arrow" aria-hidden="true">→</div>
+            </div>
+            <div class="flow-step step-aloe">
+              <span class="ingredient-label">Aloe Vera</span>
+              <div class="ingredient-tube">
+                <div class="tube-body"></div>
+                <div class="gel-stream"></div>
+              </div>
+              <div class="flow-arrow" aria-hidden="true">→</div>
+            </div>
+            <div class="flow-step step-glycerin">
+              <span class="ingredient-label">Glycerin</span>
+              <div class="ingredient-dropper">
+                <div class="dropper-bulb"></div>
+                <div class="dropper-neck"></div>
+                <div class="dropper-drops"></div>
+              </div>
+              <div class="flow-arrow" aria-hidden="true">→</div>
+            </div>
+            <div class="flow-step step-mixing">
+              <span class="ingredient-label">Mixing</span>
+              <div class="mixing-beaker">
+                <div class="beaker-liquid swirl-liquid"></div>
+              </div>
+              <div class="flow-arrow" aria-hidden="true">→</div>
+            </div>
+            <div class="flow-step step-pour">
+              <span class="ingredient-label">Pouring</span>
+              <div class="pour-scene">
+                <div class="pour-beaker">
+                  <div class="pour-beaker-liquid"></div>
+                  <div class="pour-stream"></div>
+                </div>
+                <div class="fill-bottle">
+                  <div class="fill-bottle-liquid"></div>
+                </div>
+              </div>
+              <div class="flow-arrow" aria-hidden="true">→</div>
+            </div>
+            <div class="flow-step step-ready">
+              <span class="ingredient-label">Ready!</span>
+              <div class="final-bottle">
+                <div class="final-bottle-body"></div>
+                <div class="sparkle s1"></div>
+                <div class="sparkle s2"></div>
+                <div class="sparkle s3"></div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <div class="steps-list">
+          <article class="step-box">
+            <div class="step-number">1</div>
+            <div class="step-content">
+              <div class="step-text">
+                <h2>Sanitize Work Area &amp; Stage Containers</h2>
+                <p>Disinfect stainless benches, arrange validated mixing vessels, funnels, and dosing bottles, and verify that every component is logged in the batch worksheet.</p>
+              </div>
+              <div class="step-visual lab-visual visual-stage" aria-hidden="true">
+                <div class="stage-table"></div>
+                <div class="stage-bottle"></div>
+                <div class="stage-spray">
+                  <div class="spray-neck"></div>
+                  <div class="spray-head"></div>
+                  <div class="spray-mist"></div>
+                </div>
+                <div class="stage-cloth"></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="step-box">
+            <div class="step-number">2</div>
+            <div class="step-content">
+              <div class="step-text">
+                <h2>Measure Alcohol Base</h2>
+                <p>Using a calibrated cylinder or mass balance, measure the required volume of 96% ethanol (or 99.8% isopropyl alcohol) destined for the batch.</p>
+              </div>
+              <div class="step-visual lab-visual visual-alcohol" aria-hidden="true">
+                <div class="alcohol-cylinder">
+                  <div class="alcohol-fill"></div>
+                </div>
+                <div class="alcohol-funnel"></div>
+                <div class="alcohol-gauge"></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="step-box">
+            <div class="step-number">3</div>
+            <div class="step-content">
+              <div class="step-text">
+                <h2>Dose Hydrogen Peroxide</h2>
+                <p>Add 3% hydrogen peroxide into the alcohol base, ensuring the droplet stream flows steadily to eliminate spores without overshooting the specification.</p>
+              </div>
+              <div class="step-visual lab-visual visual-peroxide" aria-hidden="true">
+                <div class="peroxide-dropper">
+                  <div class="peroxide-liquid"></div>
+                  <div class="peroxide-drop"></div>
+                </div>
+                <div class="peroxide-vessel">
+                  <div class="peroxide-base"></div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="step-box">
+            <div class="step-number">4</div>
+            <div class="step-content">
+              <div class="step-text">
+                <h2>Blend Glycerol &amp; Optional Thickener</h2>
+                <p>Slowly add glycerol and any carbomer pre-dispersion while stirring to achieve uniform distribution and avoid localized high-viscosity clumps.</p>
+              </div>
+              <div class="step-visual lab-visual visual-blend" aria-hidden="true">
+                <div class="blend-vessel">
+                  <div class="blend-stirrer"></div>
+                  <div class="blend-liquid"></div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="step-box">
+            <div class="step-number">5</div>
+            <div class="step-content">
+              <div class="step-text">
+                <h2>Dilute with Sterile Water &amp; Homogenize</h2>
+                <p>Top up with chilled sterile or boiled-cooled water, then homogenize the batch until alcohol, peroxide, and humectants reach consistent concentrations throughout.</p>
+              </div>
+              <div class="step-visual lab-visual visual-homogenize" aria-hidden="true">
+                <div class="homogenize-tank">
+                  <div class="homogenize-swirls"></div>
+                  <div class="homogenize-swirls reverse"></div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="step-box">
+            <div class="step-number">6</div>
+            <div class="step-content">
+              <div class="step-text">
+                <h2>Fill, Label &amp; Quarantine Bottles</h2>
+                <p>Transfer the sanitizer into sterile dispensers, apply batch labels, and quarantine the lot for 72 hours to allow peroxide to inactivate residual spores.</p>
+              </div>
+              <div class="step-visual lab-visual visual-bottling" aria-hidden="true">
+                <div class="bottling-line">
+                  <div class="bottling-nozzle"></div>
+                  <div class="bottle bottle-left">
+                    <div class="bottle-liquid"></div>
+                  </div>
+                  <div class="bottle bottle-right">
+                    <div class="bottle-liquid"></div>
+                  </div>
+                  <span class="cleanup-bubble cb1"></span>
+                  <span class="cleanup-bubble cb2"></span>
+                  <span class="cleanup-bubble cb3"></span>
+                  <span class="sparkle s1"></span>
+                  <span class="sparkle s2"></span>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="safety-tips-panel">
+          <button id="toggleSafetyTips" class="btn primary">Show Safety Tips</button>
+          <div id="safetyTips" class="safety-tips hidden">
+            <h3>General Safety Guidelines</h3>
+            <ul>
+              <li>Always wear a lab coat, safety goggles, and appropriate gloves.</li>
+              <li>Tie back long hair and avoid loose clothing near open flames or chemicals.</li>
+              <li>Never taste or directly inhale any chemical; waft vapors gently towards your nose if instructed.</li>
+              <li>Know the location of the eye-wash station, safety shower, and fire extinguisher.</li>
+              <li>Report spills or accidents to your instructor immediately and follow emergency procedures.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="main-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Chemistry Experiment Learning Portal. All rights reserved.</p>
+      <p class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="quiz.html">Quiz</a>
+        <a href="media.html">Media</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
+

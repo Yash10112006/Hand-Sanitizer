@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Production Workflow - Hand Sanitizer Formulation Portal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="main-header">
+    <div class="container nav-container">
+      <div class="logo">Chemistry Experiment <span>Portal</span></div>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="main-nav" id="mainNav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="chemicals.html">Chemicals</a></li>
+          <li><a href="procedure.html">Procedure</a></li>
+          <li><a href="diagram.html" class="active">Block Diagram</a></li>
+          <li><a href="media.html">Media</a></li>
+          <li><a href="applications.html">Applications</a></li>
+          <li><a href="reactions.html">Reactions</a></li>
+          <li><a href="quiz.html" class="btn-nav">Quiz</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <section class="page-hero">
+      <div class="container">
+        <h1>Hand Sanitizer Production Flow</h1>
+        <p>Follow the sanitizer workflow from workspace sanitization through bottling and quarantine to maintain WHO compliance.</p>
+      </div>
+    </section>
+
+    <section class="diagram-section">
+      <div class="container">
+        <div class="block-diagram">
+          <div class="diagram-row">
+            <div class="diagram-node" data-label="Workspace Prep">
+              <h2>Sanitize Workspace</h2>
+              <p>Clean benches, confirm PPE, and review batch records before opening chemicals.</p>
+            </div>
+            <div class="diagram-arrow">➜</div>
+            <div class="diagram-node" data-label="Alcohol Verification">
+              <h2>Verify Alcohol Supply</h2>
+              <p>Check strength certificates, measure required volume, and stage sterile containers.</p>
+            </div>
+          </div>
+
+          <div class="diagram-row">
+            <div class="diagram-arrow vertical">⬇</div>
+          </div>
+
+          <div class="diagram-row">
+            <div class="diagram-node" data-label="Peroxide Addition">
+              <h2>Dose Hydrogen Peroxide</h2>
+              <p>Add 3% peroxide to the alcohol base, ensuring slow, even incorporation.</p>
+            </div>
+            <div class="diagram-arrow">➜</div>
+            <div class="diagram-node" data-label="Humectant Blend">
+              <h2>Blend Glycerol &amp; Thickener</h2>
+              <p>Introduce glycerol and optional carbomer while maintaining constant mixing.</p>
+            </div>
+          </div>
+
+          <div class="diagram-row">
+            <div class="diagram-arrow vertical">⬇</div>
+          </div>
+
+          <div class="diagram-row">
+            <div class="diagram-node wide" data-label="Homogenize &amp; Hold">
+              <h2>Homogenize, Bottle &amp; Quarantine</h2>
+              <p>Top up with sterile water, homogenize the batch, fill labeled dispensers, and quarantine for 72 hours.</p>
+            </div>
+          </div>
+        </div>
+        <p class="diagram-note">Hover over each block to see how every stage contributes to a safe, effective sanitizer batch.</p>
+      </div>
+    </section>
+
+    <section class="diagram-images">
+      <div class="container">
+        <div class="image-card">
+          <h3>Block Diagram</h3>
+          <img src="images/Block_Diagram.jpeg" alt="Block Diagram">
+        </div>
+        <div class="image-card">
+          <h3>Process Flow Diagram</h3>
+          <img src="images/Processed_Flow.jpeg" alt="Processed Flow">
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="main-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Chemistry Experiment Learning Portal. All rights reserved.</p>
+      <p class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="quiz.html">Quiz</a>
+        <a href="media.html">Media</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
+

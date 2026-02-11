@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz - Hand Sanitizer Formulation Portal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="main-header">
+    <div class="container nav-container">
+      <div class="logo">Chemistry Experiment <span>Portal</span></div>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="main-nav" id="mainNav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="chemicals.html">Chemicals</a></li>
+          <li><a href="procedure.html">Procedure</a></li>
+          <li><a href="diagram.html">Block Diagram</a></li>
+          <li><a href="media.html">Media</a></li>
+          <li><a href="applications.html">Applications</a></li>
+          <li><a href="reactions.html">Reactions</a></li>
+          <li><a href="quiz.html" class="active btn-nav">Quiz</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <section class="page-hero">
+      <div class="container">
+        <h1>Interactive Quiz</h1>
+        <p>Test your readiness to produce WHO-compliant alcohol-based hand sanitizer safely and consistently.</p>
+      </div>
+    </section>
+
+    <section class="quiz-wrapper">
+      <div class="container">
+        <div class="quiz-container">
+          <div class="quiz-header">
+            <h2>Sanitizer Production Readiness</h2>
+            <span class="quiz-status">Question 1 of 5</span>
+          </div>
+          <p class="quiz-question">Select the correct option to begin.</p>
+          <ul class="quiz-options">
+            <li class="quiz-option">
+              <label>
+                <input type="radio" name="quizOption" value="0">
+                <span>Option A</span>
+              </label>
+            </li>
+            <li class="quiz-option">
+              <label>
+                <input type="radio" name="quizOption" value="1">
+                <span>Option B</span>
+              </label>
+            </li>
+          </ul>
+          <div class="quiz-controls">
+            <button class="btn primary" id="quizNext">Next Question</button>
+            <button class="btn secondary" id="quizRestart">Restart Quiz</button>
+          </div>
+          <p class="quiz-result"></p>
+        </div>
+
+        <div class="accordion">
+          <article class="accordion-item">
+            <header class="accordion-header">
+              <h3>Why include hydrogen peroxide in the recipe?</h3>
+              <span class="accordion-icon">›</span>
+            </header>
+            <div class="accordion-body">
+              Hydrogen peroxide stays in the batch to neutralize spores on packaging surfaces. The 72-hour quarantine lets it complete that job before the sanitizer is released.
+            </div>
+          </article>
+          <article class="accordion-item">
+            <header class="accordion-header">
+            <h3>Why should the batch sit for 72 hours?</h3>
+              <span class="accordion-icon">›</span>
+            </header>
+            <div class="accordion-body">
+              The hold period allows hydrogen peroxide to oxidize microbial spores that could be present in bottles or closures, reducing the contamination risk for end users.
+            </div>
+          </article>
+          <article class="accordion-item">
+            <header class="accordion-header">
+            <h3>Can we swap glycerol for another humectant?</h3>
+              <span class="accordion-icon">›</span>
+            </header>
+            <div class="accordion-body">
+              Yes—skin-safe humectants such as propylene glycol or aloe can supplement or replace glycerol, provided they are compatible with the alcohol base and properly documented.
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="main-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Chemistry Experiment Learning Portal. All rights reserved.</p>
+      <p class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="quiz.html">Quiz</a>
+        <a href="media.html">Media</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
+

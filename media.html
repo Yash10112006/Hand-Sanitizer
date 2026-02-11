@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Media Gallery - Hand Sanitizer Formulation Portal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="main-header">
+    <div class="container nav-container">
+      <div class="logo">Chemistry Experiment <span>Portal</span></div>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="main-nav" id="mainNav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="chemicals.html">Chemicals</a></li>
+          <li><a href="procedure.html">Procedure</a></li>
+          <li><a href="diagram.html">Block Diagram</a></li>
+          <li><a href="media.html" class="active">Media</a></li>
+          <li><a href="applications.html">Applications</a></li>
+          <li><a href="reactions.html">Reactions</a></li>
+          <li><a href="quiz.html" class="btn-nav">Quiz</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <section class="page-hero">
+      <div class="container">
+        <h1>Media &amp; Visuals</h1>
+        <p>Use these clips and reference photos to visualize critical sanitizer production steps, from alcohol inspection to bottling.</p>
+      </div>
+    </section>
+
+    <section class="media-section">
+      <div class="container">
+        <h2>Video Placeholders</h2>
+        <div class="video-grid">
+          <div class="video-card">
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/nQVRx09Qk_k" frameborder="0" allowfullscreen></iframe>
+            <p>This video demonstrates the complete procedure for preparing an alcohol-based hand sanitizer in a laboratory setting. The experiment includes measuring and mixing key ingredients such as alcohol, glycerin, hydrogen peroxide, and distilled water in the correct proportions. Proper safety measures and hygienic handling techniques are followed throughout the process. This experiment highlights the importance of formulation accuracy and showcases the practical application of chemistry in everyday health and hygiene.</p>
+          </div>
+          <div class="video-card">
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/S57q13tN25M" frameborder="0" allowfullscreen></iframe>
+            <p>This video focuses on the final stages of the hand sanitizer preparation experiment. It shows the careful mixing of ingredients to achieve a uniform and effective solution. The process emphasizes correct stirring techniques, consistency of the mixture, and proper storage of the final product. The experiment demonstrates how scientific principles are applied to create hygiene products that help reduce the spread of germs and maintain public health.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="media-section">
+      <div class="container">
+        <h2>Image Gallery</h2>
+        <p class="section-intro">Click an image to open a closer look at each production milestone.</p>
+        <div class="image-grid">
+          <div class="image-card">
+            <img src="images/gallery1.png" alt="Students preparing ingredients and pouring liquid" class="gallery-image" data-caption="Students preparing ingredients: one person pours liquid from a bottle while a teammate observes. Chemical bottles and a blue tray with glassware are staged on the bench for the formulation.">
+          </div>
+          <div class="image-card">
+            <img src="images/gallery2.png" alt="Pouring liquid from a cylinder into a beaker" class="gallery-image" data-caption="Pouring a clear liquid from a graduated vessel into a wide-mouthed beaker during the formulation procedure. Lab glassware and reagent bottles are visible in the background.">
+          </div>
+          <div class="image-card">
+            <img src="images/gallery3.png" alt="Measuring ethanol for sanitizer with cylinder" class="gallery-image" data-caption="Measuring ethanol for sanitizer: a student pours liquid into a measuring cylinder. The ethanol bottle (with flammability warning) and lab reagents are visible; the whiteboard in the background notes the sanitizer activity.">
+          </div>
+          <div class="image-card">
+            <img src="images/gallery4.png" alt="Students checking liquid level in measuring cylinder" class="gallery-image" data-caption="Students checking the liquid level in a measuring cylinder during hand sanitizer preparation. The whiteboard shows 'Sanitizer!' and procedure notes in this collaborative lab setting.">
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="imageModal" class="modal hidden">
+    <div class="modal-content">
+      <button class="modal-close" id="modalClose" aria-label="Close image">&times;</button>
+      <img id="modalImage" src="" alt="Expanded view">
+      <p id="modalCaption"></p>
+    </div>
+    <div class="modal-backdrop"></div>
+  </div>
+
+  <footer class="main-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Chemistry Experiment Learning Portal. All rights reserved.</p>
+      <p class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="quiz.html">Quiz</a>
+        <a href="media.html">Media</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
+
